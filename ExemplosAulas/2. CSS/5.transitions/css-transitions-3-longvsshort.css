@@ -6,12 +6,11 @@
 .box:first-child {
     background-color: orange;
 
-    transition: width 0.5s 1s, height 0.5s, background-color .5s;
+    transition: width 0.5s 1s, height 0.5s, background-color 1.5s;
 }
 
-.box:last-child {  
+.box:last-child {
     background-color: lightblue;
-
     transition-property: width;
     transition-duration: 0.5s;
     transition-delay: 0.5s;

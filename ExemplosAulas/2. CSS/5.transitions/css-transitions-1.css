@@ -17,7 +17,7 @@ li {
 
 .transition {
   transition-property: border-radius;
-  transition-duration: 500ms;
+  transition-duration: 200ms;
 }
 
 a {
