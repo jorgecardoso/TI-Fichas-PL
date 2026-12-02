@@ -1,0 +1,22 @@
+form {
+    outline: 1px solid black;
+}
+
+#lista_alunos {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.aluno {
+    border: 1px solid blue;
+    border-radius: 10px;
+    background-color:aquamarine;
+    height: 150px;
+    text-align: center;
+}
+
+.aluno span {
+    padding: 5px;
+    outline: 1px solid blue;
+}
